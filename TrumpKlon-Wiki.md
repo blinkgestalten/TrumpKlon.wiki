@@ -1,0 +1,19 @@
+Welcome to the TrumpKlon stup guide!
+Don't worry - the TrumpKlon Setup is super easy. It's just fantastic.
+
+# TrumpKlon Prerequisites
+
+All you need is 
+*a RaspberryPi
+*a fresh SD card for your Raspberry Pi
+*a Twitter account
+
+# TrumpKlon Setup Steps
+
+The four setup steps are given below.
+Just follow the links for more details. It's incredibly easy.
+
+1. Create an SDK account for your Twitter account
+2. Create a Raspberry Pi image on the SD card using PiBakery
+3. Run the automatic install of TrumpKlon on the Raspberry Pi
+4. Configure TrumpKlon with your Twitter Account SDK codes
