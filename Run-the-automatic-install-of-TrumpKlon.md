@@ -4,7 +4,7 @@ The automatic install of TrumpKlon is super easy. It's so easy because it's auto
 
 2. Attach your Raspberry Pi to your network, using a LAN cable.
 
-Make sure that your router is configured to support DHCP. 
+Make sure that your router is configured to support DHCP.
 DHCP is required to automatically assign your Raspberry Pi an IP address
 and to provide internet access for your Raspberry Pi.
 **Internet access is mandatory for the PiBakery install script**,
