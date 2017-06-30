@@ -21,4 +21,4 @@ The install script takes quite a while to complete (about 30-40 minutes).
 Note that the install is done as soon as your Raspberry ends up in the 
 Pixel user interface.
 
-Now you are ready to proceed with the final configuration step.
+Now you are ready to proceed with the [final configuration step](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-4:-Configure-TrumpKlon).
