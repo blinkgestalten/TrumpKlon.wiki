@@ -1,1 +1,38 @@
-More text to come ...
+You are almost there! The remaining setup steps are a piece of cake.
+
+For the configuration step, you might want to change the keyboard layout to your favourite region.
+Just launch Raspberry Pi Configuration via Menu "Preferences"/"Raspberry Pi Configuration",
+select the "Localisation" tab and click the "Set Keyboard..." button.
+
+For the configuration, you need to enter the Twitter SDK data.
+Manually typing this data is error prone, therefore it is strongly recommended to copy/paste the data instead.
+The best idea is to create a file TwitterData.txt as described in step 1.
+
+1. On the Raspberry Pi, open a command shell
+
+2. Type "cd ElektroKlon" to change to the ElektroKlon directory
+
+3. Type "./Configure.sh" to start the configuration program
+
+4. At the "1) ConsumerKey" prompt, enter your Twitter ConsumerKey, confirm it with the enter key
+
+5. At the "2) ConsumerSecret" prompt, enter your Twitter ConsumerSecret, confirm with the enter key
+
+6. At the "3) AccessToken" prompt, enter your Twitter AccessToken, confirm with the enter key
+
+7. At the "4) AccessTokenSecret" prompt, enter your TwitterAccessTokenSecret, confirm with the enter key
+
+8. At the "5) ScreenName" prompt, enter your ScreenName (the Twitter account name), confirm with the enter key
+
+9. Now the configuration data is saved to file ElektroKlon.exe.config and the configuration program terminates.
+You are prompted to verify your inputs. It is a good idea to do that. Really.
+In case of typos in your Twitter data, open file ElektroKlon.exe.config, fix the typos and save the changed file.
+
+10. You are now ready to test your Twitter connection: type "./Configure.sh" to start the test program.
+
+The test program promps you with the Twitter parameters again and tries to send a tweet.
+If the test program terminates with message "Twitter update succeeded!", 
+then everything went fine and TrumpKlon is properly set up.
+
+11. Reboot your Raspberry Pi to launch TrumpKlon.
+From now on, TrumpKlon will automatically be launched after every boot.
