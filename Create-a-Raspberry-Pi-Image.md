@@ -7,7 +7,7 @@ Follow these steps to create the TrumpKlon Raspberry Pi image on the SD Card:
 1. Donwload PiBakery
 Just in case you are wondering why the download is so big: it contains a full Raspbian Image.
 
-2. Download the [TrumpKlon install script](https://github.com/blinkgestalten/TrumpKlon/blob/master/PiBakery/TrumpKlon.xml) for PiBakery.
+2. Download the [TrumpKlon install script](https://github.com/blinkgestalten/TrumpKlon/raw/master/PiBakery/TrumpKlon.xml) for PiBakery.
 
 3. Insert your SD card
 
