@@ -28,7 +28,7 @@ The best idea is to create a file TwitterData.txt as described in step 1.
 You are prompted to verify your inputs. It is a good idea to do that. Really.
 In case of typos in your Twitter data, open file `ElektroKlon.exe.config`, fix the typos and save the changed file.
 
-10. You are now ready to test your Twitter connection: type "`./Configure.sh`" to start the test program.
+10. You are now ready to test your Twitter connection: type "`./Test.sh`" to start the test program.
 
 The test program promps you with the Twitter parameters again and tries to send a tweet.
 If the test program terminates with message "`Twitter update succeeded!`", 
