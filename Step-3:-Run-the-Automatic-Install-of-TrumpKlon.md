@@ -1,4 +1,5 @@
-The automatic install of TrumpKlon is super easy. It's so easy because it's automatic.
+The automatic install of TrumpKlon is super easy.  
+It's so easy because it's automatic.
 
 1. Insert the SD card you just created into your Raspberry Pi
 
