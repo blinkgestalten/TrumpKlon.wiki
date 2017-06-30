@@ -1,5 +1,6 @@
 Welcome to the TrumpKlon stup guide!
-Don't worry - the TrumpKlon Setup is super easy. It's just fantastic.
+Don't worry - the TrumpKlon Setup is super easy. 
+It's just fantastic.
 
 # TrumpKlon Prerequisites
 
@@ -10,8 +11,8 @@ All you need is
 
 # TrumpKlon Setup Steps
 
-The four setup steps are given below.
-Just follow the links for more details. It's incredibly easy.
+The four setup steps are given below. It's as easy as 1-2-3.
+Just follow the links for more details. It's so easy.
 
 1. [Create an SDK account](https://github.com/blinkgestalten/TrumpKlon/wiki/Create-a-Twitter-SDK-account) for your Twitter account
 2. [Create a Raspberry Pi Image](https://github.com/blinkgestalten/TrumpKlon/wiki/Create-a-Raspberry-Pi-Image) on the SD card using PiBakery
