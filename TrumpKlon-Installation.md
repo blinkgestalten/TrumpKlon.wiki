@@ -1,5 +1,5 @@
-Welcome to the TrumpKlon setup guide!
-Don't worry - the TrumpKlon Setup is super easy.
+Welcome to the TrumpKlon setup guide!  
+Don't worry - the TrumpKlon Setup is super easy.  
 It's just fantastic.
 
 # TrumpKlon Prerequisites
@@ -11,7 +11,7 @@ All you need is
 
 # TrumpKlon Setup Steps
 
-The four setup steps are given below. It's as easy as 1-2-3.
+The four setup steps are given below. It's as easy as 1-2-3.  
 Just follow the links for more details. It's so easy.
 
 1. [Create an SDK account](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-1:-Create-a-Twitter-SDK-account) for your Twitter account
