@@ -30,7 +30,7 @@ In case of typos in your Twitter data, open file `ElektroKlon.exe.config`, fix t
 
 10. You are now ready to test your Twitter connection: type "`./Test.sh`" to start the test program.
 
-The test program promps you with the Twitter parameters again and tries to send a tweet.
+The test program prompts you with the Twitter parameters again and tries to send a tweet.
 If the test program terminates with message "`Twitter update succeeded!`", 
 then everything went fine and TrumpKlon is properly set up.
 
