@@ -5,9 +5,9 @@ It's just fantastic.
 # TrumpKlon Prerequisites
 
 All you need is 
-*a RaspberryPi
-*a fresh SD card for your Raspberry Pi
-*a Twitter account
+* a RaspberryPi
+* a fresh SD card for your Raspberry Pi
+* a Twitter account
 
 # TrumpKlon Setup Steps
 
