@@ -8,6 +8,7 @@ All you need is
 * a RaspberryPi
 * a fresh SD card for your Raspberry Pi
 * a Twitter account
+* the [PiBakery](http://www.pibakery.org/) tool
 
 # TrumpKlon Setup Steps
 
