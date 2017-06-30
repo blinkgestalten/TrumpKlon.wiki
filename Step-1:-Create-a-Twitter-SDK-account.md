@@ -1,1 +1,3 @@
 More details to come...
+
+The next step is [creation of the Raspberry Pi image](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-2:-Create-a-Raspberry-Pi-Image).
