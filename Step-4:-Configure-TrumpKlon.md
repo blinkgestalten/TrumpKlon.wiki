@@ -10,9 +10,9 @@ The best idea is to create a file TwitterData.txt as described in step 1.
 
 1. On the Raspberry Pi, open a command shell
 
-2. Type "cd ElektroKlon" to change to the ElektroKlon directory
+2. Type "`cd ElektroKlon`" to change to the ElektroKlon directory
 
-3. Type "./Configure.sh" to start the configuration program
+3. Type "`./Configure.sh`" to start the configuration program
 
 4. At the "1) ConsumerKey" prompt, enter your Twitter ConsumerKey, confirm it with the enter key
 
