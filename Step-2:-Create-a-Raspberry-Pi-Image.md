@@ -23,3 +23,5 @@ Just in case you are wondering why the download is so big: it contains a full Ra
 
 9. Click "Start Write" to start writing the Raspberry Pi image to the SD card.
 The write operation will take quite a while (~ 10 minutes).
+
+Now you are ready to proceed with the next install step: [automatic install of TrumpKlon](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-3:-Run-the-Automatic-Install-of-TrumpKlon).
