@@ -16,9 +16,14 @@ The four setup steps are given below. It's as easy as 1-2-3.
 Just follow the links for more details. It's so easy.
 
 1. [Create an SDK account](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-1:-Create-a-Twitter-SDK-account) for your Twitter account
-2. [Create a Raspberry Pi Image](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-2:-Create-a-Raspberry-Pi-Image) on the SD card using PiBakery
-![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall1.png)
-3. [Run the automatic install of TrumpKlon](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-3:-Run-the-automatic-install-of-TrumpKlon) on the Raspberry Pi
-![TrumpKlon Install Step 2](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall2.png)
-4. [Configure TrumpKlon](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-4:-Configure-TrumpKlon) with your Twitter Account SDK codes
-![TrumpKlon Install Step 3](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall3.png)
+2. [Create a Raspberry Pi Image](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-2:-Create-a-Raspberry-Pi-Image) on the SD card using PiBakery  
+
+![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall1.png)  
+
+3. [Run the automatic install of TrumpKlon](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-3:-Run-the-automatic-install-of-TrumpKlon) on the Raspberry Pi  
+
+![TrumpKlon Install Step 2](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall2.png)  
+
+4. [Configure TrumpKlon](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-4:-Configure-TrumpKlon) with your Twitter Account SDK codes  
+
+![TrumpKlon Install Step 3](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall3.png)  
