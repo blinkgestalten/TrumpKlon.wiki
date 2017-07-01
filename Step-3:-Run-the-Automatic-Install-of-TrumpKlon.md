@@ -1,3 +1,5 @@
+![TrumpKlon Install Step 3](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall2.png)  
+
 The automatic install of TrumpKlon is super easy.  
 It's so easy because it's automatic.
 
