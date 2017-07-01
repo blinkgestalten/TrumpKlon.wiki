@@ -1,3 +1,5 @@
+![TrumpKlon Install Step 4](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall3.png)  
+
 You are almost there! The remaining setup steps are a piece of cake.
 
 For the configuration step, you might want to change the keyboard layout to your favourite region.
