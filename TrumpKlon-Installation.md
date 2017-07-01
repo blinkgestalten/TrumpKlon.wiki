@@ -5,10 +5,15 @@ It's just fantastic.
 # TrumpKlon Prerequisites
 
 All you need is 
-* a RaspberryPi
-* a fresh SD card for your Raspberry Pi
+* a RaspberryPi  
+![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/RasPiIcon.png)  
+
+* a fresh SD card for your Raspberry Pi  
+![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/SDCardIcon.png)  
+
 * a Twitter account
-* the [PiBakery](http://www.pibakery.org/) tool
+* the [PiBakery](http://www.pibakery.org/) tool  
+![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/PiBakeryIcon.png)  
 
 # TrumpKlon Setup Steps
 
