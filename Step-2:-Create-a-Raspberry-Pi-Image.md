@@ -1,3 +1,5 @@
+![TrumpKlon Install Step 2](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall1.png)  
+
 Before you can start with Image creation, you Need to download [PiBakery](http://www.pibakery.org/) tool.
 
 PiBakery is a tool for easily setting up SD cards with a specially configured Raspbian image.
