@@ -11,9 +11,10 @@ All you need is
 * a fresh SD card for your Raspberry Pi  
 ![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/SDCardIcon.png)  
 
-* a Twitter account
 * the [PiBakery](http://www.pibakery.org/) tool  
 ![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/PiBakeryIcon.png)  
+
+* a Twitter account
 
 # TrumpKlon Setup Steps
 
