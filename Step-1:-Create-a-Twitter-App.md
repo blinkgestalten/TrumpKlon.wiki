@@ -51,7 +51,7 @@ For TwitterScreenName, add the name of your Twitter account.
 
 Copy the text file with the Twitter information to an USB stick.
 You will need the information in the text file when configuring
-your Raspberry Pi.  
+your Raspberry Pi in step 4.  
 
 ![Twitter Sample Data](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/05_TwitterDataSample.png) 
 
