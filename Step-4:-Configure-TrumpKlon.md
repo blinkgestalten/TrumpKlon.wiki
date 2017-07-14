@@ -6,7 +6,7 @@ For the configuration step, you might want to change the keyboard layout to your
 Just launch Raspberry Pi Configuration via Menu "Preferences"/"Raspberry Pi Configuration",
 select the "Localisation" tab and click the "Set Keyboard..." button.
 
-For the configuration, you need to enter the details of the Twitter app you created in Step 1.
+For configuration, you need to enter the details of the Twitter app you created in Step 1.
 Manually typing this data is error prone, therefore it is strongly recommended to copy/paste the data instead.
 The best idea is to create a text file with all Twitter data as described in step 1.
 Copy this text file to an USB stick and connect the USB stick to your Raspberry Pi.
