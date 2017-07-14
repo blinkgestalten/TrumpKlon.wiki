@@ -13,7 +13,7 @@ and log in with your Twitter credentials.
 
 ![Twitter App Login](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/01_TwitterAppLogin.png) 
 
-3. Enter the application details the TrumpKlon application:
+3. Enter the application details for your TrumpKlon application:
 - Name: e.g. "Freds TrumpKlon"
 - Description: e.g. "My automatic TrumpKlon"
 - Website: e.g. "https://github.com/blinkgestalten/TrumpKlon" or your own webpage
