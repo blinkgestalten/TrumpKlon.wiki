@@ -37,9 +37,14 @@ all details that are required for TrumpKlon access to your twitter app.
 - Access Token
 - Access Token Secret
 
-![Twitter App Consumer Key](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/03_TwitterAppConsumerKey.png) 
+![Twitter App Consumer Key](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/03_TwitterAppConsumerKey.png)  
 
-![Twitter App Access Token](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/04_TwitterAppAccessToken.png) 
+_Screenshot: Consumer Key and Consumer Secret_
+
+![Twitter App Access Token](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/04_TwitterAppAccessToken.png)   
+
+_Screenshot: Access Token and Access Token Secret_  
+
 
 8. Create a text file containing the Twitter information.  
 For TwitterScreenName, add the name of your Twitter account.  
