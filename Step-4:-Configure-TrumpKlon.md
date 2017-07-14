@@ -19,7 +19,12 @@ Copy this text file to an USB stick and connect the USB stick to your Raspberry 
 
 3. Type "`./Configure.sh`" to start the configuration program
 
-4. At the "`1) ConsumerKey`" prompt, enter your Twitter ConsumerKey, confirm it with the enter key
+4. At the "`1) ConsumerKey`" prompt, enter your Twitter ConsumerKey, confirm it with the enter key.  
+
+Hint: if you copied the consumer key from the text file mentioned above,
+then you may paste it by right-clicking the mouse in the console window.
+The right-click opens a context menu with a "Paste" entry.  
+
 
 5. At the "`2) ConsumerSecret`" prompt, enter your Twitter ConsumerSecret, confirm with the enter key
 
