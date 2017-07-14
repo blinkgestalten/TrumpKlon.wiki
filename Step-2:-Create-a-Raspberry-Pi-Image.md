@@ -13,7 +13,7 @@ Just in case you are wondering why the download is so big: it contains a full Ra
 2. Download the [latest TrumpKlon release zip](https://github.com/blinkgestalten/TrumpKlon/releases/download/v0.91/TrumpKlon091.zip).  
 
 Note: the zip contains the install script for PiBakery.
-There is no Need to download any other files from the TrumpKlon github project. 
+There is no need to download any other files from the TrumpKlon github project. 
 The PiBakery install script is all you need.
 
 3. Insert your SD card
