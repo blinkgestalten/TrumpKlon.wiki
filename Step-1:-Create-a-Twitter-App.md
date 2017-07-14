@@ -30,7 +30,7 @@ all details that are required for TrumpKlon access to your twitter app.
 
 6. Select the "Keys and Access Tokens" tab  
 
-7. Note the following information that is given on the "Keys and Access Tokens" tab  
+7. Note that the following information is given on the "Keys and Access Tokens" tab:  
 
 - Consumer Key (API Key)
 - Consumer Secret (API Secret)
