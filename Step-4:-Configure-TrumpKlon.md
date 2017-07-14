@@ -8,7 +8,10 @@ select the "Localisation" tab and click the "Set Keyboard..." button.
 
 For the configuration, you need to enter the Twitter SDK data.
 Manually typing this data is error prone, therefore it is strongly recommended to copy/paste the data instead.
-The best idea is to create a file TwitterData.txt as described in step 1.
+The best idea is to create a text file with all Twitter data as described in step 1.
+Copy this text file to an USB stick and connect the USB stick to your Raspberry Pi.
+
+![Twitter Sample Data](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/05_TwitterDataSample.png) 
 
 1. On the Raspberry Pi, open a command shell
 
