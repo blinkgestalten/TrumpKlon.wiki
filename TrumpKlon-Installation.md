@@ -21,7 +21,7 @@ All you need is
 The four setup steps are given below. It's as easy as 1-2-3.  
 Just follow the links for more details. It's so easy.
 
-1. [Create a Twitter App](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-1:-Create-a-Twitter-SDK-account) for your Twitter account
+1. [Create a Twitter App](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-1:-Create-a-Twitter-App) for your Twitter account
 2. [Create a Raspberry Pi Image](https://github.com/blinkgestalten/TrumpKlon/wiki/Step-2:-Create-a-Raspberry-Pi-Image) on the SD card using PiBakery  
 
 ![TrumpKlon Install Step 1](https://github.com/blinkgestalten/TrumpKlon/blob/master/Images/TrumpKlonInstall1.png)  
