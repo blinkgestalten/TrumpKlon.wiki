@@ -1,6 +1,9 @@
-**Prerequisite**
+**Prerequisite**  
+
 Make sure that you activated a mobile phone number in your Twitter profile.
-This mobile phone number is mandatory if you want to use Twitter apps. 
+This mobile phone number is mandatory if you want to use Twitter apps!  
+
+
 
 
 1. Start your web browser and navigate to https://apps.twitter.com 
