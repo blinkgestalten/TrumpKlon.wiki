@@ -10,7 +10,7 @@ Follow these steps to create the TrumpKlon Raspberry Pi image on the SD Card:
 
 Just in case you are wondering why the download is so big: it contains a full Raspbian Image.
 
-2. Download the [latest TrumpKlon release zip](https://github.com/blinkgestalten/TrumpKlon/releases/download/v0.91/TrumpKlon091.zip).  
+2. Download the [latest TrumpKlon release zip](https://github.com/blinkgestalten/TrumpKlon/releases/download/v1.04/TrumpKlon104.zip).  
 
 Note: the zip contains the install script for PiBakery.
 There is no need to download any other files from the TrumpKlon github project. 
