@@ -6,7 +6,7 @@ PiBakery is a tool for easily setting up SD cards with a specially configured Ra
 For TrumpKlon we need a Raspbian image with the Mono package and the TrumpKlon software.
 Follow these steps to create the TrumpKlon Raspberry Pi image on the SD Card:
 
-1. Donwload [PiBakery](http://www.pibakery.org/)  
+1. Donwnload [PiBakery Version 0.38](https://github.com/davidferguson/pibakery/releases/download/v0.3.8/PiBakery.Setup.exe)  
 
 Just in case you are wondering why the download is so big: it contains a full Raspbian Image.
 
