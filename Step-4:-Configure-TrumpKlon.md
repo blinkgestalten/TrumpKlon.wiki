@@ -48,7 +48,7 @@ then everything went fine and TrumpKlon is properly set up.
 It is recommended to set the correct timezone, so that TrumpKlon twitters for you 
 at reasonable office hours (at around 9:00, 11:30, 14:45, 18:30, 21:30).
 
-So set the timezone, open the Raspberry Pi Configuration dialog from the applications menu:
+To set the timezone, open the Raspberry Pi Configuration dialog from the applications menu:
 click the raspberry icon in the upper left, then click "Preferences", 
 then click "Raspberry Pi Configuration".
 
