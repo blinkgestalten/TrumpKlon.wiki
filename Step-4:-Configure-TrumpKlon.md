@@ -44,5 +44,17 @@ The test program prompts you with the Twitter parameters again and tries to send
 If the test program terminates with message "`Twitter update succeeded!`", 
 then everything went fine and TrumpKlon is properly set up.
 
-11. Reboot your Raspberry Pi to launch TrumpKlon.
+11. You might want to configure your Raspberry Pi now.
+It is recommended to set the correct timezone, so that TrumpKlon twitters for you 
+at reasonable office hours (at around 9:00, 11:30, 14:45, 18:30, 21:30).
+
+So set the timezone, open the Raspberry Pi Configuration dialog from the applications menu:
+click the raspberry icon in the upper left, then click "Preferences", 
+then click "Raspberry Pi Configuration".
+
+In the "Raspberry Pi Configuration" dialog, click the "Localisation" tab,
+then click the "Set Timezone..." button. Choose the appropriate timezone and 
+close all configuration dialogs by confirming with "OK".
+
+12. Reboot your Raspberry Pi to launch TrumpKlon.
 From now on, TrumpKlon will automatically be launched after every boot.
